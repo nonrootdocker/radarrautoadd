@@ -5,11 +5,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1797212638,
-        "narHash": "sha256-91r7/CizqQ7iZn1OgCBgnhX9qt0abNmfcI+x6K2kAqk=",
+        "lastModified": 1798681389,
+        "narHash": "sha256-KXQC/+xhIzxeAxoqzfdTE1Sb8Cl+nQ9Jujxb4ILPH8w=",
         "owner": "nonrootdocker",
         "repo": "minimalbase",
-        "rev": "d7d6645137779f61c51857b2f8c81b43d497c49d",
+        "rev": "13cf201042d3aa547994f728c7d41d73a09a5082",
         "type": "github"
       },
       "original": {
